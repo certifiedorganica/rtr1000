@@ -1,0 +1,20 @@
+{
+    "id": "rtr1000",
+    "name": "RTR Series 1",
+    "description": "RTR Series 1 rake for usbahn save in Subway Builder.",
+    "version": "0.1",
+    "author": {
+		"name": "certifiedorganica",
+		"url": null
+	},
+    "main": "index.js",
+	"license": "MIT",
+	"keywords": [
+		"subway-builder",
+		"mod"
+	],
+	"subwayBuilderVersion": ">=1.8.0",
+	"dependencies": {
+	  "subway-builder": ">=1.8.0"
+	}
+}
