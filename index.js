@@ -1,6 +1,5 @@
 const api = window.SubwayBuilderAPI;
-
-api.trains.registerTrainType({
+        api.trains.registerTrainType({
             "id": "rtr1000",
             "name": "RTR Series 1",
             "description": "High capacity intraregional rake for New York City's first rapidtransituntermagnetschwebebahn, entered service in 2040",
@@ -10,9 +9,9 @@ api.trains.registerTrainType({
                 "accelerationCurve": {
                     "a0": 1.15,
                     "a1": 1.15,
-                    "v1": 25,
-                    "v2": 50,
-                    "exponent": 1.5
+                    "v1": 52,
+                    "v2": 58,
+                    "exponent": 8
                 },
                 "maxSpeed": 65,
                 "maxSpeedLocalStation": 65,
@@ -65,7 +64,7 @@ api.trains.registerTrainType({
                 "RAMP": .52
             },
             "Manufacturer": ["Canarsie Linear Railcar"],
-            "compatibleTrackTypes": ["rtr1000"],
+            "compatibleTrackTypes": ["rtr1000", "1435JP-360"],
             "allowGradeCrossing": true,
             "allowAtGradeRoadCrossing": true,
             "gradeCrossingBaseCost": 18e4,
